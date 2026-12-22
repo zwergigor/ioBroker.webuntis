@@ -141,7 +141,7 @@ class Webuntis extends utils.Adapter {
             });
         }
         this.setTimeout(() => {
-            if (this.loginSuccessful)
+            if (this.loginSuccessful || !this.anonymousLogin)
                 this.readDataFromWebUntis();
         }, 3000);
     }
